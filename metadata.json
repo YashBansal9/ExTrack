@@ -1,0 +1,5 @@
+{
+  "name": "ExTrack - AI Expense Tracker",
+  "description": "A smart personal finance dashboard with transaction tracking, visualizations, and Gemini-powered financial advice.",
+  "requestFramePermissions": []
+}
